@@ -1,0 +1,24 @@
+.sps-controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 8px;
+  flex-shrink: 0;
+}
+
+.sps-controls-step-icon {
+  display: inline-flex;
+}
+
+.sps-controls-segmented {
+  margin-left: 4px;
+  margin-right: 4px;
+}
+
+.sps-controls-segmented label:not(:has(:checked)):hover > div {
+  background-color: var(--figma-color-bg-tertiary);
+}
+
+.sps-controls-spacer {
+  flex: 1;
+}
