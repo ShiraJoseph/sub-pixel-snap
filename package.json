@@ -21,7 +21,7 @@
     "editorType": [
       "figma"
     ],
-    "id": "sub-pixel-snap",
+    "id": "1639093161374379946",
     "name": "Sub-Pixel Snap",
     "main": "src/main.ts",
     "ui": "src/ui.tsx",
