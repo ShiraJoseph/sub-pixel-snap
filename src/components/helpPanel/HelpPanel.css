@@ -17,6 +17,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  color: var(--figma-color-text);
 }
 
 .sps-help-panel-text {
@@ -28,19 +29,37 @@
   color: var(--figma-color-text);
 }
 
-.sps-help-panel-disclaimer {
+.sps-help-panel-notes {
   grid-column: 1 / -1;
-  margin: 8px 0 0 0;
-  font-size: 10.5px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--figma-color-border);
+}
+
+.sps-help-panel-notes-heading {
+  margin: 0 0 6px 0;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--figma-color-text);
+}
+
+.sps-help-panel-notes-list {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 11px;
   line-height: 1.5;
 }
 
-.sps-help-panel-disclaimer-italic {
-  grid-column: 1 / -1;
-  margin: 8px 0 0 0;
-  padding-top: 8px;
-  border-top: 1px solid var(--figma-color-border);
-  font-size: 10.5px;
-  line-height: 1.5;
-  font-style: italic;
+.sps-help-panel-notes-list strong {
+  color: var(--figma-color-text);
+}
+
+.sps-help-panel-notes-list li {
+  margin-bottom: 4px;
+}
+
+.sps-help-panel-notes-list li:last-child {
+  margin-bottom: 0;
 }

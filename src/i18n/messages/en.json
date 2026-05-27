@@ -17,8 +17,10 @@
   "help.grid.description": "A grid overlay indicating the current snap step.",
   "help.recenter.title": "Recenter grid.",
   "help.recenter.description": "Drop a fresh grid over your current viewport.",
-  "help.disclaimer.collaborators": "Heads up: while the grid is on, others in the file can see it. Turn it off to hide it from exports, presentations, and screen shares.",
-  "help.disclaimer.figmaConflict": "Disclaimer: true snap-on-drag functionality isn't possible without changes to Figma itself, so you may notice Figma briefly fighting a snap mid-drag. Positions still land on the grid when you release.",
+  "help.notes.heading": "Heads up",
+  "help.notes.frames": "**Only vectors are currently supported by Sub-Pixel Snap.** Frames will snap to whole pixels.",
+  "help.notes.collaborators": "**Others in the file can see the grid** when it is on. Turn it off to hide it from exports, presentations, and screen shares.",
+  "help.notes.midDrag": "**Positions still land on the grid when you release.** True snap-on-drag functionality isn't possible without changes to Figma itself, so you may notice Figma briefly fighting a snap mid-drag.",
   "notify.grid.limit": "Grid would draw {count} lines, exceeding the {max} cap. Shrink the stencil or pick a coarser step.",
   "notify.plugin.failed": "Sub-Pixel Snap failed to start: {error}"
 }

@@ -47,8 +47,12 @@ export const useHelpPanelModel = () => {
       description: translate('help.recenter.description'),
     },
   ];
-  const collaboratorsDisclaimer = translate('help.disclaimer.collaborators');
-  const figmaConflictDisclaimer = translate('help.disclaimer.figmaConflict');
+  const notesHeading = translate('help.notes.heading');
+  const notes = [
+    translate('help.notes.collaborators'),
+    translate('help.notes.midDrag'),
+    translate('help.notes.frames'),
+  ];
 
-  return { entries, collaboratorsDisclaimer, figmaConflictDisclaimer };
+  return { entries, notesHeading, notes };
 };
