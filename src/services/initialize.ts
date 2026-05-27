@@ -40,7 +40,6 @@ export const initialize = async (deps: InitializeDeps): Promise<void> => {
   const { grid, snapToSubPixel, settings } = deps;
 
   await settings.load();
-  pushState(settings);
 
   on<LoadHandler>('LOAD', () => {
     pushState(settings);
