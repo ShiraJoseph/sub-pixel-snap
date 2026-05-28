@@ -4,6 +4,8 @@
 
 A Figma plugin that snaps vector nodes, shapes, and layers to fractional pixel grids (0.5px, 0.25px, or 0.125px) so you stop ending up with soft edges when you work in fractional coordinates.
 
+Published plugin: https://www.figma.com/community/plugin/1639093161374379946/sub-pixel-snap
+
 ## Why
 
 Figma rounds dragged nodes to whole pixels when "Snap to Pixel Grid" is on, and gives no way to snap to fractional steps. If you draw icons or UI at 1.5x / 2x / 3x and care about pixel grid alignment at the source scale, every drag puts your edges off the half-pixel grid. Sub-Pixel Snap snaps live as you drag, on the step you pick.
